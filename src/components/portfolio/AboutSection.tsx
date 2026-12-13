@@ -29,9 +29,7 @@ const AboutSection = () => {
               to extract meaningful insights from data.
             </p>
             <p className="font-body text-lg text-muted-foreground leading-relaxed">
-              My goal is to contribute to how teams understand and leverage data in 
-              professional soccer, building tools and AI models that help coaches, scouts, 
-              and analysts make better decisions.
+              This website is a collection of my projects and research in both my professional and personal interests. Feel free to check out my blog or anything else, and don't hesitate to reach out if you want to discuss any of my work or potential collaborations!
             </p>
           </div>
           <div>

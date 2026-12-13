@@ -11,6 +11,20 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Bid Layering Algorithm",
+    description: "A program using the IressAPI to place and update bids in live markets. The algorithm layers bids at different price levels and volumes, updating them in real-time based on market conditions. Helps market makers to maintain desired quotes.No live demo available, reach out for more information.",
+    technologies: ["Python", "IressAPI", "Tkinter"],
+    githubUrl: "",
+    liveUrl: "",
+  },
+  {
+    title: "Phone Trading Software",
+    description: "A web app that allows traders to place trades and manage positions via a phone interface. The app connects to the IressAPI and provides real-time market data and order placement. A cloudflare server is used and connected to via Flask, allowing secure access and ease of use. No live demo available, reach out for more information.",
+    technologies: ["Python", "IressAPI", "Flask", "CloudFlare"],
+    githubUrl: "",
+    liveUrl: "",
+  },
+  {
     title: "Sports Event Tagger",
     description: "Upload game film and manually tag events, then export data files to CSV for easy analysis. Designed for coaches and analysts who want to build their own datasets.",
     technologies: ["Python", "OpenCV", "Pandas", "Tkinter"],
@@ -40,8 +54,7 @@ const ProjectsSection = () => {
           Projects
         </h2>
         <p className="font-body text-lg text-muted-foreground mb-12 max-w-2xl">
-          A selection of my soccer analytics and development projects. Each one represents 
-          a step in my journey to better my skills as a programmer and data scientist.
+          A selection of various programming projects I've worked on. Personal interests have live demonstrations available, while professional work is often proprietary and not publicly accessible.
         </p>
         <div className="grid md:grid-cols-2 gap-6">
           {projects.map((project) => (

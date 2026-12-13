@@ -2,8 +2,6 @@ const skills = [
   "Python",
   "C++",
   "C",
-  "Matlab",
-  "SQL",
   "Machine Learning",
   "Data Analytics",
   "Statistical Modeling",
@@ -21,10 +19,10 @@ const AboutSection = () => {
           <div className="md:col-span-2 space-y-6">
             <p className="font-body text-lg text-muted-foreground leading-relaxed">
               I'm a Mathematical Science undergrad turned Computer Science Master's 
-              graduate, specializing in machine learning and data analytics. My passion 
-              lies at the intersection of soccer and data science.
+              graduate, specializing in machine learning and data analytics. I currently work as a market maker at DS Market Solutions, looking to further my career as a quantitative trader/researcher.
             </p>
             <p className="font-body text-lg text-muted-foreground leading-relaxed">
+              On the side, I have a strong passion for soccer analytics.
               Having played competitive soccer at the semi-pro and university level 
               in Canada, I bring a unique perspective to sports analytics. I understand 
               the game from a player's viewpoint and combine that with technical skills 

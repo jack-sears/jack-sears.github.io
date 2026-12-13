@@ -14,11 +14,11 @@ const HeroSection = () => {
           Jack Sears
         </h1>
         <p className="font-heading text-xl md:text-2xl text-primary font-medium mb-4">
-          Programmer & Aspiring Soccer Analyst
+          Mathematics and Programming
         </p>
         <p className="font-body text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
           MSc in Machine Learning & Data Analytics. Former competitive soccer player 
-          building tools to bridge the gap between performance data and actionable insights.
+          currently working in finance as a market maker, while pursuing a passion for soccer analytics on the side.
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
